@@ -12,6 +12,8 @@
   display: block;
   padding: 24px 16px;
   background-color: transparent;
+  padding: 0;
+  margin-bottom: 24px;
 }
 
 .card header p {
@@ -29,4 +31,16 @@
   font-weight: var(--font-title-weight);
   margin-top: 24px;
   display: inline-block;
+}
+.button {
+    width: 280px;
+    height: 64px;
+    line-height: 64px;
+    color: var(--text-secondary-color);
+    font-weight: var(--font-title-weight);
+    font-size: 20px;
+    background-color: var(--button-primary-color);
+    border-radius: 16px;
+    display: inline-block;
+    text-decoration: none;
 }
