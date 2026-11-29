@@ -40,4 +40,9 @@ button {
   box-sizing: 0;
 }
 
-
+body {
+  font-family: "Montserrat";
+  width: 100%;
+  align-items: center;
+  position: relative;
+}
