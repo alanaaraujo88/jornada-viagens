@@ -1,0 +1,59 @@
+body {
+  font-family: "Montserrat";
+  width: 100%;
+  align-items: center;
+  position: relative;
+}
+.banner img {
+  width: 100%;
+}
+.banner-mobile {
+  display: block;
+}
+.banner-tablet {
+  display: none;
+}
+.banner-desktop {
+  display: none;
+}
+
+.intro-text {
+  text-align: center;
+  font-weight: var(--font-text-weight);
+  font-size: 20px;
+  line-height: 32px;
+  margin: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .banner-mobile {
+    display: none;
+  }
+  .banner-tablet {
+    display: block;
+  }
+  .banner-desktop {
+    display: none;
+  }
+  .intro-text {
+    font-size: 32px;
+    line-height: 150%;
+    margin: 60px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .banner-mobile {
+    display: none;
+  }
+  .banner-tablet {
+    display: none;
+  }
+  .banner-desktop {
+    display: block;
+  }
+  .intro-text {
+    font-size: 32px;
+    line-height: 150%;
+    margin: 120px;
+  }
+}
