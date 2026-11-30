@@ -35,7 +35,7 @@
   .hero h2 {
     font-size: 32px;
     line-height: 150%;
-    padding: 88px 120px;
+    padding: 88px 120px 0 120px;
   }
 }
 @media screen and (min-width: 1920px) {

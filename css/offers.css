@@ -55,18 +55,22 @@
 .card.japao {
   background: url(../img/fundo-japao.jpg) no-repeat;
   background-size: cover;
+  filter: brightness(60%);
 }
 .card.san-andreas {
   background: url(../img/fundo-san-andreas.jpg) no-repeat;
   background-size: cover;
+  filter: brightness(60%);
 }
 .card.paraiba {
   background: url(../img/fundo-paraiba.jpg) no-repeat;
   background-size: cover;
+  filter: brightness(60%);
 }
 .card.manaus {
   background: url(../img/fundo-manaus.jpg) no-repeat;
   background-size: cover;
+  filter: brightness(60%);
 }
 
 @media screen and (min-width: 768px) {

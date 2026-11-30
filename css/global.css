@@ -45,6 +45,10 @@ body {
   color: var(--text-primary-color);
 }
 
+.section-title {
+  padding: 88px 0 32px 0;
+}
+
 .section-title h2 {
   font-size: 32px;
   font-weight: var(--font-title-weight);

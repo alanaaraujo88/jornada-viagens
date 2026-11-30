@@ -1,3 +1,22 @@
-.destination-section .section-title {
+/* .destination-section .section-title {
   padding: 88px 0 32px 0;
+} */
+
+.destination-div {
+  width: 100%;
+  text-align: left;
+  align-items: center;
+  justify-content: center;
+}
+
+.destination img {
+  width: 312px;
+  height: 360px;
+}
+.destination h4 {
+  font-size: 28px;
+  font-weight: var(--font-title-weight);
+}
+.destination p{
+    
 }
