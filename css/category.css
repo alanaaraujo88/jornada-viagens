@@ -1,6 +1,6 @@
-.categories-search .section-title {
+/* .categories-search .section-title {
   padding: 88px 0 32px 0;
-}
+} */
 .category-div {
   padding: 88px auto;
   width: 100%;
@@ -49,7 +49,7 @@
 
 @media screen and (min-width: 1024px) {
    .category-cards {
-    width: 400px;
+    width: 312px;
     height: 220px;
   }
 
