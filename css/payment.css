@@ -1,0 +1,112 @@
+.payment-section {
+  width: 100%;
+}
+.div-content-text {
+  display: block;
+  width: 312px;
+  margin: auto;
+  text-align: left;
+  padding-bottom: 24px;
+}
+.desktop-view {
+  display: block;
+  width: 100%;
+}
+
+.div-grid-image {
+  display: grid;
+  grid-template-columns: repeat(2, 144px);
+  gap: 24px;
+  height: 460px;
+  width: 100%;
+  justify-content: center;
+}
+.div-image {
+  width: 144px;
+  height: 254px;
+}
+.div-image.two-column {
+  grid-column: span 2;
+  width: 312px;
+  height: 182px;
+}
+
+.div-image.bag {
+  background-image: url(../img/payment-bag.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.div-image.passport {
+  background-image: url(../img/payment-passport.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.div-image.people {
+  background-image: url(../img/payment-people.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+@media screen and (min-width: 768px) {
+  .div-content-text {
+    width: 648px;
+  }
+  .div-grid-image {
+    grid-template-columns: repeat(2, 312px);
+  }
+  .div-image {
+    width: 312px;
+  }
+  .div-image.two-column {
+    grid-column: span 2;
+    width: 648px;
+  }
+  .div-image.bag {
+    background-image: url(../img/payment-bag-tablet.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .div-image.passport {
+    background-image: url(../img/payment-passport-tablet.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .div-image.people {
+    background-image: url(../img/payment-people-tablet.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .desktop-view {
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    gap: 24px;
+  }
+  .div-grid-image {
+    width: 790px;
+  }
+  .div-content-text {
+    display: block;
+    justify-content: left;
+    width: 384px;
+    margin: 0;
+  }
+  .div-content-text .content-title {
+    margin-top: 0;
+  }
+    .div-image {
+    width: 384px;
+    height: 254;;
+  }
+  .div-image.two-column {
+    grid-column: span 2;
+    width: 790px;
+    height: 182px;
+  }
+  .div-grid-image {
+    grid-template-columns: repeat(2, 384px);
+  }
+}

@@ -24,17 +24,12 @@
 }
 .destination h4 {
   width: 312px;
-  font-size: 28px;
-  font-weight: var(--font-title-weight);
   margin-top: 24px;
   margin-bottom: 24px;
 }
 .destination p {
   width: 312px;
-  font-size: 20px;
-  font-weight: var(--font-text-weight);
   margin-bottom: 24px;
-  line-height: 1.5;
 }
 .destination .button {
   text-align: center;
@@ -61,7 +56,7 @@
     width: 100%;
     display: flex;
     flex-direction: row;
-    justify-content:center;
+    justify-content: center;
     align-items: center;
     gap: 24px;
   }
