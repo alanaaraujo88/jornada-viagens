@@ -38,4 +38,9 @@
     padding: 88px 160px;
     width: 1220px;
   }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
 }
