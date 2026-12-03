@@ -1,0 +1,77 @@
+/* 
+evaluation-section - seção inteira do ema
+section-title - nome da seção
+eval-container - toda a parte do conteudo
+single-eval - conteudo de 1 unica avaliação
+eval-text  - texto da avaliação
+eval-profile - nome do avaliador + estrelas
+rating - todas as estrelas
+star - uma unica estrela
+*/
+
+.eval-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  justify-items: center;
+  align-items: center;
+  width: 100%;
+}
+.single-eval {
+  width: 312px;
+  padding-bottom: 32px;
+}
+.eval-container .single-eval header {
+  background-color: transparent;
+  line-height: 28px;
+  font-size: 16px;
+  padding: 0;
+  padding-bottom: 8px;
+  text-align: justify;
+}
+.single-eval footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.star {
+  font-size: 32px;
+  color: #b81515;
+}
+.single-eval footer h4 {
+  font-size: 20px;
+  margin: 0;
+}
+.eval-profile {
+  margin-left: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .single-eval {
+    width: 648px;
+  }
+  .single-eval footer {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .eval-container {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+  .single-eval {
+    width: 384px;
+  }
+  .single-eval footer {
+    display: flex;
+  }
+  .eval-container .single-eval header {
+    height: 112px;
+    align-items: flex-start;
+  }
+}

@@ -98,4 +98,12 @@
   .card {
     width: 650px;
   }
+  .offers-cards {
+    width: 1500px;
+  }
+  .offers {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
 }
