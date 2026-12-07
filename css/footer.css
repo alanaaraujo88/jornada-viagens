@@ -25,6 +25,7 @@ social-network - div com as redes sociais
 }
 .footer-info a {
   margin-bottom: 16px;
+  text-decoration: none;
 }
 
 .logo-footer {
